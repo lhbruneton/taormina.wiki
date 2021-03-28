@@ -10,5 +10,10 @@ Fully playable basic game.
 * No validation of rules
 ## Version 0.2.x
 UI/UX improvements.
+* smart/dumb components
+* change OnPush
+* layout
+* icons, background images, colors
 ## Version 0.3.x
 Rules validation.
+* phases system
